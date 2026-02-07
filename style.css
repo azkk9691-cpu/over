@@ -1,0 +1,143 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+.nav_item{
+    height: 64px;
+    background-color: navy;
+}
+.one{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    right: 580px;
+    gap: 30px;
+    top: 15px;
+}
+.one select{
+    border: none;
+    background-color: navy;
+    color: white;
+}
+.one h1{
+    color: white;
+}
+.five{
+    border-radius: 50px;
+    color: white;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 2px 2px 10px white;
+}
+.four{
+    background-color: black;
+    color: white;
+    box-shadow: 2px 2px 5px white;
+}
+.six{
+    background-color: #BFAFF2;
+    color: white;
+}
+.two{
+    position: relative;
+    left: 1000px;
+}
+.lll{
+    position: relative;
+    left: 1140px;
+    bottom: 20px;
+    color: white;
+}
+.fff{
+    border-radius: 15px;
+    background-color: #BFAFF2;
+    color: #333333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 175px;
+    height: 50px;
+    position: relative;
+    left: 1300px;
+    bottom: 57px;
+}
+.father_1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    position: relative;
+    top: 500px;
+    color: white;
+    
+}
+.sooon{
+     width: 325px;
+    height: 240px;
+    background-color: #333333;
+    border-radius: 32px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.dds{
+    background-color: midnightblue;
+    height: 1000px;
+}
+.img_1{
+    width: 248px;
+    height: 320px;
+}
+.img_father{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    position: relative;
+    bottom: 780px;
+}
+.ddda{
+    position: relative;
+    top: 35px;
+}
+.gig{
+    position: relative;
+    top: 90px;
+    left: 80px;
+}
+.gig_1{
+    position: relative;
+    left: 400px;
+    bottom: 175px;
+}
+.nav_item_1{
+    height: 64px;
+    background-color: navy;
+    position: relative;
+    bottom: 400px;
+}
+.ovned_1 li{
+    position: relative;
+    top: 20px;
+    left: 30px;
+    color: white;
+}
+.ovned{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+.ovned a{
+    color: white;
+    position: relative;
+    z-index: 1;
+    bottom: 360px;
+    left: 600px;
+}
